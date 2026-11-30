@@ -73,16 +73,3 @@ npm start
 npx ng serve
 ```
 Ứng dụng sẽ chạy tại `http://localhost:4200/` và tự động reload khi chỉnh sửa mã nguồn.
-
-### Build Production
-```bash
-cd fe
-npm run build
-```
-Kết quả build được lưu trong thư mục `fe/dist/`.
-
-### Chạy Unit Test
-```bash
-cd fe
-npm test
-```
